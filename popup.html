@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Tracker</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div>
+        <h1>Study Tracker</h1>
+        <p>Manage subjects, topics, and progress.</p>
+      </div>
+      <div class="status-chip" id="statusChip">0 done</div>
+    </header>
+
+    <section class="add-group">
+      <input id="subjectInput" type="text" placeholder="Add new subject" />
+      <button id="addSubjectBtn">Add</button>
+    </section>
+
+    <main id="subjectList" class="subject-list"></main>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

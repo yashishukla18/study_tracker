@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Study Tracker",
+  "version": "1.0",
+  "description": "A lightweight study tracker with subjects and topics.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
